@@ -1,6 +1,6 @@
 # Hi, I'm [Aidan Chang](https://aidan-t-chang.github.io)
 
-Cybersecurity, Machine Learning, Software Engineering
+Cybersecurity, Machine Learning, Software Engineering  
 Even though my interests might be more specific, I'm always on the lookout to learn everything I can about computer science!
 
 [changaidan2@gmail.com](changaidan2@gmail.com)  
